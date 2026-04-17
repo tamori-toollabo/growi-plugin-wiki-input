@@ -1,0 +1,15 @@
+.wiki-input-group {
+  margin: 0.5rem 0;
+}
+.wiki-input-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+.wiki-input-group .form-control {
+  width: 100%;
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+}
