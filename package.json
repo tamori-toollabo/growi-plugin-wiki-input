@@ -4,7 +4,10 @@
   "type": "module",
   "growiPlugin": {
     "schemaVersion": "4",
-    "types": ["script"]
+    "types": ["script"],
+    "entryPoints": {
+      "client": "dist/client-entry.js"
+    }
   },
   "files": ["dist"],
   "dependencies": {
