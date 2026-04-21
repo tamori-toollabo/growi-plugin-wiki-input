@@ -5,14 +5,11 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: 'client-entry.tsx',
-      external: ['react', 'react-dom'],
       output: {
+        format: 'iife',
+        name: 'WikiInputPlugin',
         entryFileNames: 'client-entry.js',
         assetFileNames: 'client-entry[extname]',
-        globals: {
-          react: 'React',
-          'react-dom': 'ReactDOM'
-        }
       }
     }
   }
